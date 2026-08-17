@@ -1,10 +1,11 @@
 {
   "name": "@abin/endpointslices-extension",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "EndpointSlices in the Network section for OpenLens",
   "renderer": "dist/renderer.js",
   "engines": {
-    "lens": "^6.3.0"
+    "lens": "^6.3.0",
+    "freelens": "^1.0.0"
   },
   "scripts": {
     "build": "npx webpack",
